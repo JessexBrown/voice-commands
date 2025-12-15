@@ -1,0 +1,13 @@
+# model development
+sounddevice
+soundfile
+numpy
+librosa
+scikit-learn
+torch
+transformers
+
+# application development
+streamlit
+pycaw
+comtypes
